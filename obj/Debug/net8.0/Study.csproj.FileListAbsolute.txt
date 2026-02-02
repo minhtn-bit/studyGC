@@ -1,0 +1,15 @@
+/Users/frehser_game_math_05/GC Project/study/bin/Debug/net8.0/Study
+/Users/frehser_game_math_05/GC Project/study/bin/Debug/net8.0/Study.deps.json
+/Users/frehser_game_math_05/GC Project/study/bin/Debug/net8.0/Study.runtimeconfig.json
+/Users/frehser_game_math_05/GC Project/study/bin/Debug/net8.0/Study.dll
+/Users/frehser_game_math_05/GC Project/study/bin/Debug/net8.0/Study.pdb
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/Study.GeneratedMSBuildEditorConfig.editorconfig
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/Study.AssemblyInfoInputs.cache
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/Study.AssemblyInfo.cs
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/Study.csproj.CoreCompileInputs.cache
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/Study.sourcelink.json
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/Study.dll
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/refint/Study.dll
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/Study.pdb
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/Study.genruntimeconfig.cache
+/Users/frehser_game_math_05/GC Project/study/obj/Debug/net8.0/ref/Study.dll
